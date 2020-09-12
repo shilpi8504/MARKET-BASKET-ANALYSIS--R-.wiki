@@ -1,6 +1,6 @@
 Welcome to the MARKET-BASKET-ANALYSIS--R- wiki!
 
-A market basket analysis or recommendation engine [1] is what is behind all these recommendations we get when we go shopping online or whenever we receive targeted advertising. The underlying engine collects information about people’s habits and knows that if people buy Liquor and red wine, they are usually also interested in bottled beer. So, the next time you go to the supermarket and liquor and wine, be ready to get a recommendation for some bottled beer!
+A market basket analysis or recommendation engine  is what is behind all these recommendations we get when we go shopping online or whenever we receive targeted advertising. The underlying engine collects information about people’s habits and knows that if people buy Liquor and red wine, they are usually also interested in bottled beer. So, the next time you go to the supermarket and liquor and wine, be ready to get a recommendation for some bottled beer!
 
 A typical analysis goal when applying market basket analysis it to produce a set of association rules in the following form: IF {Liquor, red wine,} THEN bottled beer
 
